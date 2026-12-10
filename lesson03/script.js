@@ -29,3 +29,14 @@ dogRequest.onreadystatechange = function () {
 }
 
 dogRequest.send()
+
+//EXIT TICKET
+/*
+1. let xhr = new XMLHttpRequest();
+
+2. .send();
+
+3. Error 404 means the file is not found.
+
+4. readyState is a property. 
+*/
