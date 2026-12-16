@@ -1,0 +1,14 @@
+{
+    "teamName" : "Goobers", "sport": "Tennis",
+    "coach": {"name": "Anum", "yearsCoaching": 13},
+    "players": [
+        {"name": "John", "number": 13, 
+        "position": "Defender"},
+        {"name": "Jimmy", "number": 5, 
+        "position": "Baseline"},
+        {"name": "Julie", "number": 20, 
+        "position": "Attacker"},
+        {"name": "Jessica", "number": 15, 
+        "position": "All-Court"}
+    ]
+}

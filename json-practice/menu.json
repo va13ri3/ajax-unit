@@ -1,0 +1,11 @@
+{
+    "date": "Monday",
+    "items": [
+        {"item": "Pizza", "price": 3.50,
+        "vegetarian": true},
+        {"item": "Chicken Sandwich",
+        "price": 4.25, "vegetarian": false},
+        {"item": "Salad", "price": 3.00,
+        "vegetarian": true}
+    ]
+}
