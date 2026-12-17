@@ -17,7 +17,7 @@ playlistRequest.onload = function() {
     let playlist = JSON.parse(playlistRequest.responseText);
     console.log("How many songs: " + playlist.length);
     console.log("First song Title: " + playlist[0].title);
-    console.log("First song Title: " + playlist[2].artist);
+    console.log("Third song Artist: " + playlist[2].artist);
     console.log("Last Title: " + `${playlist[playlist.length - 1].title}`);
     console.log("Length of first two songs (minutes): " + (playlist[0].minutes + playlist[1].minutes));
 };
@@ -54,4 +54,12 @@ menuRequest.onload = function() {
 menuRequest.send();
 
 //Task 5
-newSong
+let newSong = {"title": "New Song", "artist": "New Artist", "minutes": 3.5, "explicit": false};
+console.log(JSON.stringify(newSong));
+
+
+/*EXIT TICKETTTT
+1. JSON.parse()
+2. team.players[2].position
+3. 404 means file was not found (error)
+*/
