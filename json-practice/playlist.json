@@ -7,7 +7,6 @@
     "minutes": 3.5, "explicit": false},
     {"title": "Starting Over", "artist": "LSD and the Search for God",
     "minutes": 3.5, "explicit": false},
-
-
-{"title": "For Us", "artist": "V", "minutes": 3.5, "explicit": false}
+    {"title": "For Us", "artist": "V", 
+    "minutes": 3.5, "explicit": false}
 ]
