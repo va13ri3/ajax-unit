@@ -1,11 +1,11 @@
 [
-    {"title": "song1", "artist": "name1",
+    {"title": "Stargazing", "artist": "The Neighbourhood",
     "minutes": 3.5, "explicit": false},
-    {"title": "song2", "artist": "name2",
+    {"title": "Prankstar", "artist": "CODE KUNST",
     "minutes": 3.5, "explicit": false},
-    {"title": "song3", "artist": "name3",
+    {"title": "Simple", "artist": "Kali Uchis",
     "minutes": 3.5, "explicit": false},
-    {"title": "song4", "artist": "name4",
+    {"title": "Starting Over", "artist": "LSD and the Search for God",
     "minutes": 3.5, "explicit": false}
 ]
 
